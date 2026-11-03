@@ -28,7 +28,7 @@
 <nav><a href="#fr">Français</a><a href="#en">English</a></nav>
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité — TrackPadel</h1>
-<p><em>Dernière mise à jour : 19 octobre 2026</em></p>
+<p><em>Dernière mise à jour : 3 novembre 2026</em></p>
 <p>TrackPadel compte les points de tes matchs de padel sur ta montre Wear OS ou Garmin et ton téléphone Android. Cette page explique quelles données l'appli utilise, et ce qu'elle en fait.</p>
 <h2>Qui est responsable de tes données</h2>
 <ul>
@@ -50,8 +50,8 @@
 <li><strong>Matchs</strong> : scores, déroulé des points, format, durée, et si tu les précises, la façon dont les points se terminent.</li>
 <li><strong>Prénoms des joueurs</strong> que tu saisis dans le carnet, pour composer les équipes.</li>
 <li><strong>Cardio et calories</strong> (si tu actives « Cardio et calories » sur la montre) : fréquence cardiaque, calories et durée de la séance, mesurées par ta montre pendant le match.</li>
-<li><strong>Cardio et calories d'une montre Garmin</strong> (seulement si tu actives « Cardio des montres Garmin » dans Réglages &gt; Confidentialité, après une confirmation, et avec le Premium) : fréquence cardiaque moyenne et maximale, sa courbe et calories mesurées par ta montre Garmin pendant le match.</li>
-<li><strong>Frappes et déplacements</strong> (si tu actives l'analyse personnelle) : la montre analyse ses capteurs de mouvement (accéléromètre, gyroscope, gravité, podomètre) pendant le match. Seuls des résumés sont conservés, point par point : pour chaque frappe, son heure, son intensité, la vitesse de rotation du poignet et l'inclinaison de l'avant-bras ; et le nombre de pas et de sauts. Aucun signal brut n'est gardé.</li>
+<li><strong>Cardio et calories d'une montre Garmin</strong> (seulement si tu actives « Cardio des montres Garmin » dans Réglages &gt; Confidentialité, après une confirmation, et avec le Premium) : fréquence cardiaque moyenne et maximale, sa courbe et calories mesurées par ta montre Garmin pendant le match. Avec l'analyse personnelle en plus : la variabilité cardiaque au repos, une valeur par point calculée par la montre à partir des intervalles entre battements pendant les pauses (les intervalles eux-mêmes ne sont pas gardés).</li>
+<li><strong>Frappes et déplacements</strong> (si tu actives l'analyse personnelle) : la montre analyse ses capteurs de mouvement (accéléromètre, gyroscope, gravité, podomètre) pendant le match. Seuls des résumés sont conservés, point par point : pour chaque frappe, son heure, son intensité, la vitesse de rotation du poignet, l'orientation de l'avant-bras et l'angle parcouru par le poignet avant l'impact ; et le nombre de pas et de sauts. Aucun signal brut n'est gardé. Si la montre est retirée du poignet pendant un point, les mesures de ce point sont écartées.</li>
 <li><strong>Statut premium</strong> : le type d'achat et sa date d'expiration, pour débloquer les fonctions premium hors connexion.</li>
 <li><strong>Ton identité</strong> (« Mon profil ») : le prénom ou pseudo que tu choisis, et un identifiant aléatoire créé par l'appli sur ton téléphone. Ils te désignent dans tes matchs et quand tu rejoins la partie d'un autre joueur.</li>
 </ul>
@@ -138,7 +138,7 @@
 <p>Désactivé par défaut (Réglages &gt; Confidentialité &gt; Lieu des matchs).</p>
 <ul>
 <li><strong>Ce qui est relevé</strong> : une position approximative de ton téléphone, une seule fois par match (au premier point). Aucun suivi pendant le match ; la montre n'est pas utilisée.</li>
-<li><strong>Où elle va</strong> : sur ton téléphone, dans « Mes lieux » (nom du club, position moyenne de tes matchs là-bas, adresse). Le match ne garde que le nom du lieu ; c'est aussi tout ce que reçoivent les autres joueurs d'un match à plusieurs. Les lieux sont inclus dans ta sauvegarde Google Drive si tu l'as activée.</li>
+<li><strong>Où elle va</strong> : sur ton téléphone, dans « Mes lieux » (nom du club, position moyenne de tes matchs là-bas, adresse). Le match garde le nom du lieu et la position du club (jamais celle de ton téléphone) ; les autres joueurs d'un match à plusieurs, présents avec toi sur le terrain, les reçoivent aussi pour voir la carte du lieu. Un match envoyé à un ami ou par lien ne garde que le nom. Les lieux sont inclus dans ta sauvegarde Google Drive si tu l'as activée.</li>
 <li><strong>Google</strong> : pour afficher la carte du lieu et proposer des noms de clubs pendant que tu tapes, la position du club et le texte tapé sont envoyés à Google Maps Platform. TrackPadel ne garde de Google que l'identifiant du lieu.</li>
 <li><strong>Carte des clubs TrackPadel (option distincte, compte requis, désactivée par défaut)</strong> : si tu l'actives, le nom et la position des clubs où tu joues sont envoyés à notre base (Firebase, europe-west1) pour proposer ces clubs aux autres joueurs. Aucune information sur toi n'y est enregistrée : ni ton compte, ni la date, ni qui a joué. On ne peut pas en retirer « tes » contributions puisqu'elles ne te sont pas rattachées. Exception : le lieu d'un <strong>match classé</strong> est toujours ajouté à cette carte, même sans l'option, pour que ses joueurs puissent rejoindre ce club (voir « Classement »).</li>
 <li><strong>Partage</strong> : le lieu n'apparaît dans un résultat partagé que si tu actives « Lieu du match » dans la fenêtre de partage.</li>
@@ -221,7 +221,7 @@
 </section>
 <section id="en" lang="en">
 <h1>Privacy policy — TrackPadel</h1>
-<p><em>Last updated: 19 October 2026</em></p>
+<p><em>Last updated: 3 November 2026</em></p>
 <p>TrackPadel keeps score of your padel matches on your Wear OS or Garmin watch and Android phone. This page explains what data the app uses and what it does with it.</p>
 <h2>Who is responsible for your data</h2>
 <ul>
@@ -243,8 +243,8 @@
 <li><strong>Matches</strong>: scores, point-by-point record, format, duration and, if you add them, how points ended.</li>
 <li><strong>Player first names</strong> you enter in the player book to build teams.</li>
 <li><strong>Heart rate and calories</strong> (if you turn on "Heart rate and calories" on the watch): heart rate, calories and session duration measured by your watch during the match.</li>
-<li><strong>Heart rate and calories from a Garmin watch</strong> (only if you turn on "Garmin watch heart rate" in Settings &gt; Privacy, after a confirmation, and with Premium): average and maximum heart rate, its curve and calories measured by your Garmin watch during the match.</li>
-<li><strong>Shots and movement</strong> (if you turn on personal analysis): the watch analyses its motion sensors (accelerometer, gyroscope, gravity, step counter) during the match. Only summaries are kept, point by point: for each shot, its time, intensity, wrist rotation speed and forearm tilt; and the number of steps and jumps. No raw signal is kept.</li>
+<li><strong>Heart rate and calories from a Garmin watch</strong> (only if you turn on "Garmin watch heart rate" in Settings &gt; Privacy, after a confirmation, and with Premium): average and maximum heart rate, its curve and calories measured by your Garmin watch during the match. With personal analysis also on: resting heart rate variability, one value per point computed by the watch from the intervals between heartbeats during pauses (the intervals themselves are not kept).</li>
+<li><strong>Shots and movement</strong> (if you turn on personal analysis): the watch analyses its motion sensors (accelerometer, gyroscope, gravity, step counter) during the match. Only summaries are kept, point by point: for each shot, its time, intensity, wrist rotation speed, forearm orientation and the angle the wrist travels before impact; and the number of steps and jumps. No raw signal is kept. If the watch is taken off the wrist during a point, that point's measurements are discarded.</li>
 <li><strong>Premium status</strong>: purchase type and expiry date, to unlock premium features offline.</li>
 <li><strong>Your identity</strong> ("My profile"): the name or nickname you choose, and a random identifier created by the app on your phone. They identify you in your matches and when you join another player's match.</li>
 </ul>
@@ -331,7 +331,7 @@
 <p>Off by default (Settings &gt; Privacy &gt; Match location).</p>
 <ul>
 <li><strong>What is collected</strong>: an approximate location of your phone, once per match (at the first point). No tracking during the match; the watch is not used.</li>
-<li><strong>Where it goes</strong>: on your phone, in "My places" (club name, average position of your matches there, address). The match only keeps the place name; that is also all the other players of a multi-player match receive. Places are included in your Google Drive backup if you turned it on.</li>
+<li><strong>Where it goes</strong>: on your phone, in "My places" (club name, average position of your matches there, address). The match keeps the place name and the club's position (never your phone's); the other players of a multi-player match, there with you on the court, receive them too so they can see the map of the place. A match sent to a friend or by link only keeps the name. Places are included in your Google Drive backup if you turned it on.</li>
 <li><strong>Google</strong>: to show the place map and suggest club names while you type, the club position and the typed text are sent to Google Maps Platform. TrackPadel only keeps Google's place identifier.</li>
 <li><strong>TrackPadel club map (separate option, account required, off by default)</strong>: if you turn it on, the name and position of the clubs where you play are sent to our database (Firebase, europe-west1) to suggest these clubs to other players. Nothing about you is stored there: no account, no date, nobody who played. Your contributions cannot be removed on request since they are not linked to you. Exception: the venue of a <strong>ranked match</strong> is always added to this map, even without the option, so that its players can join that club (see "Ranking").</li>
 <li><strong>Sharing</strong>: the place only appears in a shared result if you turn on "Match location" in the share window.</li>
