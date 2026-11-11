@@ -28,7 +28,7 @@
 <nav><a href="#fr">Français</a><a href="#en">English</a></nav>
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité — TrackPadel</h1>
-<p><em>Dernière mise à jour : 4 novembre 2026</em></p>
+<p><em>Dernière mise à jour : 11 novembre 2026</em></p>
 <p>TrackPadel compte les points de tes matchs de padel sur ta montre Wear OS ou Garmin et ton téléphone Android. Cette page explique quelles données l'appli utilise, et ce qu'elle en fait.</p>
 <h2>Qui est responsable de tes données</h2>
 <ul>
@@ -151,6 +151,15 @@
 <li>Ces envois sont rattachés à ton compte pour que tu puisses les effacer : <strong>désactiver l'option efface tous tes envois</strong>, comme la suppression du compte.</li>
 <li>Les réglages du détecteur peuvent être ajustés à distance (Firebase Remote Config), sans mise à jour de l'appli.</li>
 </ul>
+<h2>Labo des coups (facultatif, montre Wear OS)</h2>
+<p>Le Labo des coups (Réglages &gt; Match et montre, désactivé par défaut) enregistre des coups hors match : sur la montre, tu choisis un coup et tu le répètes, puis tu vérifies la séance sur ton téléphone. Les séances restent sur ton téléphone. Tu peux les partager ou les enregistrer où tu veux, et, si tu as un compte, les <strong>envoyer à TrackPadel</strong> pour améliorer la détection des frappes et des types de coups :</p>
+<ul>
+<li><strong>Seulement à ta demande</strong> : chaque séance part quand tu touches « Envoyer à TrackPadel » et que tu confirmes, jamais automatiquement.</li>
+<li><strong>Ce qui est envoyé</strong> : les mesures des capteurs de mouvement de la montre pendant la séance (accéléromètre, gyroscope, gravité), les coups détectés avec leur type et tes corrections, la date et la durée de la séance, avec ou sans balle, la version de l'appli et les modèles de ton téléphone et de ta montre.</li>
+<li><strong>Ce qui n'est jamais envoyé</strong> : tes matchs, prénoms, position, données santé (cardio, calories).</li>
+<li><strong>Où</strong> : dans Firebase Storage (Google, europe-west1), rattaché à ton compte. Seuls toi (pour les effacer) et TrackPadel y ont accès.</li>
+<li><strong>Effacer</strong> : Labo des coups &gt; « ⋯ » &gt; « Effacer mes envois » efface toutes tes séances envoyées ; la suppression du compte aussi. Elles restent sur ton téléphone tant que tu ne les supprimes pas.</li>
+</ul>
 <h2>Conseil du coach par IA (facultatif, premium)</h2>
 <p>Si tu as un compte et que tu touches « Demander un conseil » (écran Évolution), l'appli te demande d'abord ton accord, une seule fois. Ensuite, à chaque demande :</p>
 <ul>
@@ -161,7 +170,7 @@
 </ul>
 <h2>Supprimer ton compte</h2>
 <ul>
-<li><strong>Dans l'appli</strong> : Réglages &gt; Mon profil &gt; Supprimer mon compte. Ton compte, ton pseudo, ta photo de profil, l'empreinte de ta clé, tes envois de calibration, tes conseils, ta fiche de classement et tes votes sont effacés immédiatement, et tu deviens anonyme dans les matchs classés des autres joueurs ; ton identité et tes matchs restent sur tes appareils.</li>
+<li><strong>Dans l'appli</strong> : Réglages &gt; Mon profil &gt; Supprimer mon compte. Ton compte, ton pseudo, ta photo de profil, l'empreinte de ta clé, tes envois de calibration, tes séances du labo envoyées, tes conseils, ta fiche de classement et tes votes sont effacés immédiatement, et tu deviens anonyme dans les matchs classés des autres joueurs ; ton identité et tes matchs restent sur tes appareils.</li>
 <li><strong>Sans l'appli</strong> : écris à <strong><a href="mailto:contact.trackpadel@gmail.com">contact.trackpadel@gmail.com</a></strong> depuis l'adresse de ton compte Google, avec l'objet « Supprimer mon compte ». Le compte et ses données sont effacés sous 30 jours, sans rien conserver.</li>
 </ul>
 <h2>Statistiques d'usage et rapports de plantage (facultatif)</h2>
@@ -178,7 +187,7 @@
 <li>Le cardio, les calories, l'analyse personnelle, l'enregistrement dans Health Connect et les statistiques d'usage sont <strong>facultatifs</strong> et se désactivent dans les réglages.</li>
 <li>Tu peux <strong>supprimer</strong> un match, plusieurs ou tout l'historique, et retirer un joueur du carnet.</li>
 <li>Tu peux changer ou effacer ton prénom dans Réglages &gt; Mon profil, et ne jamais inviter ni rejoindre de match à plusieurs.</li>
-<li>Avec un compte, tu peux <strong>retirer ta photo de profil</strong> (Mon profil &gt; Retirer la photo) : elle est effacée. Couper la calibration des frappes efface tous tes envois.</li>
+<li>Avec un compte, tu peux <strong>retirer ta photo de profil</strong> (Mon profil &gt; Retirer la photo) : elle est effacée. Couper la calibration des frappes efface tous tes envois. « Effacer mes envois » (Labo des coups &gt; « ⋯ ») efface tes séances du labo envoyées.</li>
 <li>Le <strong>classement</strong> est facultatif : tu peux en sortir à tout moment, quitter ton club, et couper « Apparaître dans le classement public » (Mon profil &gt; Classement).</li>
 <li>Tu peux retirer les autorisations dans les réglages Android ou dans Health Connect.</li>
 <li>Tu peux <strong>couper l'envoi du cardio et des calories</strong> de ta montre Garmin (Réglages &gt; Confidentialité &gt; Cardio des montres Garmin). Les activités déjà enregistrées dans Garmin Connect y restent, et tu peux les supprimer depuis Garmin Connect.</li>
@@ -189,7 +198,7 @@
 <p>Chaque usage repose sur une base prévue par le RGPD :</p>
 <ul>
 <li><strong>Le service que tu demandes</strong> (exécution du contrat, art. 6.1.b) : compter tes matchs, l'historique, le carnet de joueurs, ton identité « Mon profil », le Premium et les achats, la sauvegarde Google Drive, le match à plusieurs, le compte, les amis, l'envoi de matchs, le parrainage, le classement entre amis et la montre Garmin (score et prénoms des équipes).</li>
-<li><strong>Ton consentement</strong> (art. 6.1.a) : les statistiques d'usage et les rapports de plantage, le lieu des matchs, la carte des clubs, la calibration des frappes, le conseil du coach par IA, l'analyse personnelle et le classement public. Tu les actives toi-même, et ils sont désactivés par défaut.</li>
+<li><strong>Ton consentement</strong> (art. 6.1.a) : les statistiques d'usage et les rapports de plantage, le lieu des matchs, la carte des clubs, la calibration des frappes, l'envoi des séances du labo, le conseil du coach par IA, l'analyse personnelle et le classement public. Tu les actives toi-même, et ils sont désactivés par défaut.</li>
 <li><strong>Ton consentement explicite pour les données de santé</strong> (art. 9.2.a) : le cardio et les calories ne sont mesurés que si tu actives « Cardio et calories », et ne vont dans Health Connect que si tu l'actives et l'autorises. L'envoi du cardio et des calories d'une montre Garmin vers ton téléphone demande aussi ton accord explicite, que tu donnes en activant le réglage et en confirmant.</li>
 <li><strong>Notre intérêt légitime</strong> (art. 6.1.f) : protéger les joueurs (blocage, signalements, refus des pseudos injurieux) et la sécurité de l'appli et du serveur.</li>
 </ul>
@@ -197,8 +206,10 @@
 <ul>
 <li><strong>Sur ta montre et ton téléphone</strong> : jusqu'à ce que tu les supprimes ou que tu désinstalles l'appli.</li>
 <li><strong>Avec ton compte</strong> : tant que ton compte existe. Tout est effacé quand tu le supprimes, dans l'appli tout de suite, par e-mail sous 30 jours.</li>
+<li><strong>Compte inutilisé</strong> : un compte sans aucune utilisation de l'appli pendant 2 ans est supprimé avec ses données. Un e-mail te prévient 30 jours avant, à l'adresse de ton compte Google : il suffit d'ouvrir TrackPadel pour le garder.</li>
 <li><strong>Durées plus courtes</strong>, détaillées plus haut : invitations à un match 3 heures, matchs envoyés à un ami ou à un joueur sans TrackPadel 30 jours au plus, match classé en attente 7 jours, contesté ou non classé 30 jours, signalements un an au plus, statistiques d'usage 2 mois, rapports de plantage 90 jours.</li>
 <li><strong>Calibration des frappes</strong> : jusqu'à ce que tu coupes l'option ou supprimes ton compte.</li>
+<li><strong>Séances du labo envoyées</strong> : jusqu'à ce que tu les effaces ou supprimes ton compte.</li>
 </ul>
 <h2>Données envoyées hors de l'Union européenne</h2>
 <ul>
@@ -221,7 +232,7 @@
 </section>
 <section id="en" lang="en">
 <h1>Privacy policy — TrackPadel</h1>
-<p><em>Last updated: 4 November 2026</em></p>
+<p><em>Last updated: 11 November 2026</em></p>
 <p>TrackPadel keeps score of your padel matches on your Wear OS or Garmin watch and Android phone. This page explains what data the app uses and what it does with it.</p>
 <h2>Who is responsible for your data</h2>
 <ul>
@@ -344,6 +355,15 @@
 <li>These uploads are linked to your account so you can erase them: <strong>turning the option off erases everything you sent</strong>, as does deleting your account.</li>
 <li>Detector settings can be adjusted remotely (Firebase Remote Config), without an app update.</li>
 </ul>
+<h2>Shot lab (optional, Wear OS watch)</h2>
+<p>The Shot lab (Settings &gt; Match and watch, off by default) records shots outside matches: on the watch, you pick a shot and repeat it, then you check the session on your phone. Sessions stay on your phone. You can share them or save them wherever you want and, if you have an account, <strong>send them to TrackPadel</strong> to improve the detection of hits and shot types:</p>
+<ul>
+<li><strong>Only when you ask</strong>: each session is sent when you tap "Send to TrackPadel" and confirm, never automatically.</li>
+<li><strong>What is sent</strong>: the readings of the watch's motion sensors during the session (accelerometer, gyroscope, gravity), the detected shots with their type and your corrections, the date and length of the session, with or without a ball, the app version and the models of your phone and watch.</li>
+<li><strong>What is never sent</strong>: your matches, first names, location, health data (heart rate, calories).</li>
+<li><strong>Where</strong>: in Firebase Storage (Google, europe-west1), linked to your account. Only you (to delete them) and TrackPadel can access them.</li>
+<li><strong>Delete</strong>: Shot lab &gt; "⋯" &gt; "Delete what I sent" deletes all the sessions you sent; deleting your account does too. They stay on your phone until you delete them.</li>
+</ul>
 <h2>AI coach advice (optional, premium)</h2>
 <p>If you have an account and tap "Ask for advice" (Progress screen), the app first asks for your consent, once. Then, for each request:</p>
 <ul>
@@ -354,7 +374,7 @@
 </ul>
 <h2>Delete your account</h2>
 <ul>
-<li><strong>In the app</strong>: Settings &gt; My profile &gt; Delete my account. Your account, nickname, profile photo, key fingerprint, calibration uploads, advice, ranking card and votes are erased immediately, and you become anonymous in other players' ranked matches; your identity and matches stay on your devices.</li>
+<li><strong>In the app</strong>: Settings &gt; My profile &gt; Delete my account. Your account, nickname, profile photo, key fingerprint, calibration uploads, sent shot lab sessions, advice, ranking card and votes are erased immediately, and you become anonymous in other players' ranked matches; your identity and matches stay on your devices.</li>
 <li><strong>Without the app</strong>: email <strong><a href="mailto:contact.trackpadel@gmail.com">contact.trackpadel@gmail.com</a></strong> from your Google account address, with the subject "Delete my account". The account and its data are erased within 30 days, with nothing kept.</li>
 </ul>
 <h2>Usage statistics and crash reports (optional)</h2>
@@ -371,7 +391,7 @@
 <li>Heart rate, calories, personal analysis, Health Connect and usage statistics are <strong>optional</strong> and can be turned off in settings.</li>
 <li>You can <strong>delete</strong> one match, several, or your whole history, and remove a player from the book.</li>
 <li>You can change or clear your name in Settings &gt; My profile, and never invite or join a match with several players.</li>
-<li>With an account, you can <strong>remove your profile photo</strong> (My profile &gt; Remove photo): it is erased. Turning off shot calibration erases all your uploads.</li>
+<li>With an account, you can <strong>remove your profile photo</strong> (My profile &gt; Remove photo): it is erased. Turning off shot calibration erases all your uploads. "Delete what I sent" (Shot lab &gt; "⋯") erases the shot lab sessions you sent.</li>
 <li>The <strong>ranking</strong> is optional: you can leave it at any time, leave your club, and turn off "Appear in the public ranking" (My profile &gt; Ranking).</li>
 <li>You can revoke permissions in Android settings or in Health Connect.</li>
 <li>You can <strong>turn off sending heart rate and calories</strong> from your Garmin watch (Settings &gt; Privacy &gt; Garmin watch heart rate). Activities already saved in Garmin Connect stay there, and you can delete them from Garmin Connect.</li>
@@ -382,7 +402,7 @@
 <p>Each use relies on a legal basis provided by the GDPR:</p>
 <ul>
 <li><strong>The service you ask for</strong> (performance of a contract, Art. 6(1)(b)): keeping score, history, the player book, your "My profile" identity, Premium and purchases, Google Drive backup, matches with several players, the account, friends, sending matches, referrals, the ranking among friends and the Garmin watch (score and team names).</li>
-<li><strong>Your consent</strong> (Art. 6(1)(a)): usage statistics and crash reports, match location, the club map, shot calibration, AI coach advice, personal analysis and the public ranking. You turn them on yourself, and they are off by default.</li>
+<li><strong>Your consent</strong> (Art. 6(1)(a)): usage statistics and crash reports, match location, the club map, shot calibration, sending shot lab sessions, AI coach advice, personal analysis and the public ranking. You turn them on yourself, and they are off by default.</li>
 <li><strong>Your explicit consent for health data</strong> (Art. 9(2)(a)): heart rate and calories are only measured if you turn on "Heart rate and calories", and only go to Health Connect if you turn it on and allow it. Sending heart rate and calories from a Garmin watch to your phone also requires your explicit consent, which you give by turning the setting on and confirming.</li>
 <li><strong>Our legitimate interest</strong> (Art. 6(1)(f)): protecting players (blocking, reports, refusing offensive usernames) and keeping the app and server secure.</li>
 </ul>
@@ -392,6 +412,7 @@
 <li><strong>With your account</strong>: as long as your account exists. Everything is erased when you delete it, at once in the app, within 30 days by email.</li>
 <li><strong>Shorter periods</strong>, detailed above: match invitations 3 hours, matches sent to a friend or to a player without TrackPadel 30 days at most, pending ranked match 7 days, disputed or unranked 30 days, reports one year at most, usage statistics 2 months, crash reports 90 days.</li>
 <li><strong>Shot calibration</strong>: until you turn the option off or delete your account.</li>
+<li><strong>Sent shot lab sessions</strong>: until you delete them or delete your account.</li>
 </ul>
 <h2>Data sent outside the European Union</h2>
 <ul>
