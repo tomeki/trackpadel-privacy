@@ -28,7 +28,7 @@
 <nav><a href="#fr">Français</a><a href="#en">English</a></nav>
 <section id="fr" lang="fr">
 <h1>Politique de confidentialité — TrackPadel</h1>
-<p><em>Dernière mise à jour : 22 novembre 2026</em></p>
+<p><em>Dernière mise à jour : 22 novembre 2026 (profil public)</em></p>
 <p>TrackPadel compte les points de tes matchs de padel sur ta montre Wear OS ou Garmin et ton téléphone Android. Cette page explique quelles données l'appli utilise, et ce qu'elle en fait.</p>
 <h2>Qui est responsable de tes données</h2>
 <ul>
@@ -135,6 +135,12 @@
 <li><strong>Notifications</strong> : un résultat à confirmer, contesté ou appliqué t'est signalé par notification (même jeton que pour les amis).</li>
 <li><strong>Quitter</strong> : Mon profil &gt; Classement &gt; Quitter le classement efface ta fiche, ta courbe et ton rang ; les matchs classés déjà joués restent chez les autres joueurs. Supprimer ton compte efface aussi tes votes, et ton pseudo est retiré des matchs classés des autres joueurs (tu y deviens anonyme).</li>
 </ul>
+<h3>Profil public (avec un compte)</h3>
+<ul>
+<li><strong>Ce qui est publié</strong> : ton pseudo, ta photo de profil, tes badges, le titre que tu as choisi, la date de création de ton compte, et les blocs que tu laisses affichés (Mon profil &gt; Profil public) : stats globales (matchs, victoires, meilleure série, matchs du mois), succès débloqués et leur date, niveau et club (si tu participes au classement), stats de la montre (matchs mesurés, frappes et calories cumulées). Ces chiffres sont calculés sur ton téléphone à partir de ton historique. <strong>Ne sont jamais publiés</strong> : le détail de tes matchs, les noms de tes partenaires et adversaires, les lieux, ta fréquence cardiaque.</li>
+<li><strong>Qui le voit</strong> : par défaut, <strong>tes amis seulement</strong>. L'option « Profil visible de tous » (désactivée par défaut) l'ouvre à <strong>tous les comptes TrackPadel</strong>, sauf ceux que tu as bloqués. Il n'est jamais visible sans compte ni sur le web.</li>
+<li><strong>Où</strong> : dans Firestore (europe-west1), écrit par la Cloud Function <code>profile</code>, republié quand il change (après un match, un succès, un changement de niveau ou de réglage). Masquer un bloc le retire du profil à la publication suivante ; supprimer ton compte efface ton profil.</li>
+</ul>
 <h2>Lieu des matchs (facultatif)</h2>
 <p>Désactivé par défaut (Réglages &gt; Confidentialité &gt; Lieu des matchs).</p>
 <ul>
@@ -233,7 +239,7 @@
 </section>
 <section id="en" lang="en">
 <h1>Privacy policy — TrackPadel</h1>
-<p><em>Last updated: 22 November 2026</em></p>
+<p><em>Last updated: 22 November 2026 (public profile)</em></p>
 <p>TrackPadel keeps score of your padel matches on your Wear OS or Garmin watch and Android phone. This page explains what data the app uses and what it does with it.</p>
 <h2>Who is responsible for your data</h2>
 <ul>
@@ -339,6 +345,12 @@
 <li><strong>Your club</strong>: you can join a club where you played at least one ranked match. To check this, the club of each ranked match is stored with that match, and the venue of a ranked match is always added to the TrackPadel club map (club name and position only), even without the "Contribute" option. The region and the country are derived from the club's position.</li>
 <li><strong>Notifications</strong>: a result to confirm, disputed or applied is notified to you (same token as for friends).</li>
 <li><strong>Leaving</strong>: My profile &gt; Ranking &gt; Leave the ranking erases your card, your curve and your rank; ranked matches already played stay with the other players. Deleting your account also erases your votes, and your username is removed from other players' ranked matches (you become anonymous there).</li>
+</ul>
+<h3>Public profile (with an account)</h3>
+<ul>
+<li><strong>What is published</strong>: your username, profile photo, badges, the title you chose, your account creation date, and the sections you keep shown (My profile &gt; Public profile): overall stats (matches, wins, best streak, matches this month), unlocked achievements and their date, level and club (if you take part in the ranking), watch stats (measured matches, total shots and calories). These figures are computed on your phone from your history. <strong>Never published</strong>: your match details, the names of your partners and opponents, places, your heart rate.</li>
+<li><strong>Who sees it</strong>: by default, <strong>your friends only</strong>. The "Profile visible to everyone" option (off by default) opens it to <strong>every TrackPadel account</strong>, except those you blocked. It is never visible without an account or on the web.</li>
+<li><strong>Where</strong>: in Firestore (europe-west1), written by the <code>profile</code> Cloud Function, republished when it changes (after a match, an achievement, a level or settings change). Hiding a section removes it at the next publication; deleting your account erases your profile.</li>
 </ul>
 <h2>Match location (optional)</h2>
 <p>Off by default (Settings &gt; Privacy &gt; Match location).</p>
