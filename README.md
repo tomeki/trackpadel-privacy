@@ -1,5 +1,6 @@
 # TrackPadel — politique de confidentialité
 
-Page publique de la politique de confidentialité de l'appli TrackPadel : https://tomeki.github.io/trackpadel-privacy/
+La politique de confidentialité de l'appli TrackPadel a déménagé le 28 novembre 2026 :
+https://trackpadel.web.app/confidentialite
 
-Source : `docs/PRIVACY.md` du dépôt de l'appli (privé). Ne pas modifier ici directement.
+Cette page ne fait plus que rediriger vers la nouvelle adresse.
